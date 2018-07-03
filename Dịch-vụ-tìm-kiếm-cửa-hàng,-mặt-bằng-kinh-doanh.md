@@ -8,13 +8,13 @@ Hiện nay, kinh doanh là việc tất yếu mà mọi người đều có nhu 
 Homedy.com - Mang tới cho các bạn thông tin về những địa chỉ đang có nhu cầu cho thuê cửa hàng, mặt bằng kinh doanh… chi tiết đầy đủ nhất giúp cho người có nhu cầu, tiết kiệm tối đa thời gian tìm kiếm.
 
 Menu:
-➤ Thư mục
-➤ Tài liệu
-➤ Bản đồ
-➤ Hình ảnh
-➤ Slide
-➤ Sites
-➤ Danh sách
+➤ [Thư mục](https://goo.gl/Bmc1Zt)
+➤ [Tài liệu](https://goo.gl/TvxFTr)
+➤ [Bản đồ](https://goo.gl/ubgr9z)
+➤ [Hình ảnh](https://goo.gl/9duqXH)
+➤ [Slide](https://goo.gl/fVekJ7)
+➤ [Sites](https://goo.gl/8wzgjw)
+➤ [Danh sách](https://goo.gl/Mb6fcF)
 
 Với hệ thống của mình, mỗi ngày chúng tôi phục vụ hàng trăm khách hàng dễ dàng tìm kiếm được cửa hàng, mặt bằng kinh doanh tại nhiều khu vực ở các thành phố lớn trên cả nước. Cùng với đó là tiếp nhận những phản hồi, đánh giá của khách hàng để tối ưu các công cụ ngày một hoàn thiện hơn, góp phần vào giải quyết nhu cầu thuê/ cho thuê cửa hàng, mặt bằng kinh doanh ngày càng bùng nổ.
 Với các chi nhánh trải đều từ Bắc vào Nam phục vụ tất cả các đối tượng khách hàng đang có nhu cầu thuê nhà tại các quận huyện lớn của Hà Nội và Sài Gòn.
